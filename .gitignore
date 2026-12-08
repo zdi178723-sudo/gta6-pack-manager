@@ -1,0 +1,13 @@
+# 运行数据与本地缓存（切勿提交个人存档和配置）
+shared_runtime/
+versions/*/_sandbox_runtime/
+versions/*/dist/
+releases/
+
+# Python 临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+build/
+*.spec
